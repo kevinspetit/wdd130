@@ -120,7 +120,8 @@ article {
     color: var(--accent2-color);
 }
 
-section {
+section,
+.contact-content {
     margin: 18px 0;
     padding: 24px;
     background-color: #f6f6f6;
