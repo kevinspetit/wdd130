@@ -1,12 +1,9 @@
+
 :root {
     --primary-color: #123b50;
-    /* deep river blue */
-    --secondary-color: #2e8063;
-    /* forest green */
+    --secondary-color: #25674f;
     --accent1-color: #f28c38;
-    /* adventure orange */
     --accent2-color: #0b1f3a;
-    /* river mist */
     --heading-font: "Times New Roman", "Georgia", serif;
     --body-font: Arial, Helvetica, sans-serif;
 }
@@ -19,18 +16,20 @@
 
 body {
     font-family: var(--body-font);
-    color: var(--accent1-color);
+    color: var(--primary-color);
 }
 
 header,
 main,
 footer {
     width: 840px;
+    max-width: 100%;
     margin: 0 auto;
 }
 
 h1,
-h2 {
+h2,
+h3 {
     font-family: var(--heading-font);
     color: var(--primary-color);
 }
@@ -41,7 +40,7 @@ header {
     align-items: center;
     gap: 24px;
     padding: 16px 24px;
-    background: #e2d6fb;
+    background-color: #e2d6fb;
 }
 
 header img {
@@ -59,7 +58,7 @@ header nav {
 header nav a {
     padding: 12px 18px;
     border: 1px solid var(--primary-color);
-    background: #fff;
+    background-color: #ffffff;
     color: var(--primary-color);
     text-decoration: none;
     text-align: center;
@@ -75,7 +74,6 @@ main {
 
 nav,
 p,
-section,
 article {
     margin: 16px;
     padding: 8px;
@@ -101,9 +99,8 @@ article {
     width: 100%;
     padding: 12px;
     text-align: center;
-    opacity: 0.7;
-    background-color: var(--accent2-color);
-    color: #fff;
+    background-color: #0b1f3acc;
+    color: #ffffff;
 }
 
 .hero article img {
@@ -119,14 +116,15 @@ article {
     left: 4%;
     right: 4%;
     padding: 18px;
-    background: rgb(255 255 255 / 80%);
+    background-color: #ffffffcc;
     color: var(--accent2-color);
 }
 
 section {
     margin: 18px 0;
     padding: 24px;
-    background: #f6f6f6;
+    background-color: #f6f6f6;
+    color: var(--secondary-color);
 }
 
 section h2 {
@@ -165,7 +163,8 @@ section h2 {
     object-fit: cover;
 }
 
-.adventure-gallery figcaption {
+.adventure-gallery figcaption,
+.employees figcaption {
     margin-top: 8px;
     font-size: 0.9rem;
 }
@@ -176,7 +175,7 @@ footer {
     justify-content: space-between;
     gap: 20px;
     padding: 20px 24px;
-    background: #e2d6fb;
+    background-color: #e2d6fb;
 }
 
 footer p {
@@ -202,11 +201,16 @@ footer p {
     object-fit: contain;
 }
 
-.company-info {
+.company-info,
+.trip-invitation,
+.home-gallery h3,
+.trip-gallery h3 {
     text-align: center;
 }
 
-.contact-content {
+.contact-content,
+.home-intro,
+.home-gallery {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 24px;
@@ -218,7 +222,8 @@ footer p {
     border: 0;
 }
 
-.contact-content form {
+.contact-content form,
+.newsletter {
     display: grid;
     gap: 10px;
     color: var(--primary-color);
@@ -239,9 +244,10 @@ form fieldset {
     padding: 12px;
 }
 
-form button {
+form button,
+.action-button {
     background-color: var(--primary-color);
-    color: white;
+    color: #ffffff;
     border: 0;
     padding: 12px;
 }
@@ -256,4 +262,44 @@ form button {
     width: 180px;
     height: 150px;
     object-fit: cover;
+}
+
+.trip-invitation {
+    padding: 24px;
+}
+
+.action-button {
+    display: inline-block;
+    padding: 12px 24px;
+    text-decoration: none;
+}
+
+.home-gallery img,
+.trip-gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.trip-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 18px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th,
+td {
+    border: 1px solid var(--primary-color);
+    padding: 12px;
+}
+
+th {
+    background-color: var(--primary-color);
+    color: #ffffff;
 }
